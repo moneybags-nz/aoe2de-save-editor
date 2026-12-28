@@ -1,0 +1,12 @@
+# Local save files and backups
+*.aoe2spgame
+*.bak
+Stockpile backups/
+
+# Local build output and temporary files
+/AoE2SaveEditor.exe
+*.tmp
+*.pdb
+.vs/
+bin/
+obj/
