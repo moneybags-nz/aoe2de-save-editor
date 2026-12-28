@@ -73,8 +73,9 @@ to close the game and open the file again. If the game does not accept
 the edited file, use Undo overwrite or recover the original backup.
 
 Overwrite, independent population changes, resource preservation and undo
-were tested with temporary save files. In-game loading and the behaviour
-of edited limits have not been verified in a running match.
+were tested with temporary save files. I also edited a save with v3.1,
+loaded it in the game and confirmed the changes. Scenarios and game
+updates can affect how the game applies population limits.
 
 Source\Build.cmd rebuilds the program using the Windows .NET Framework
 compiler. This unofficial editor includes no game files or saved matches.
