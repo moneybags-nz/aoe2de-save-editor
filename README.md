@@ -8,6 +8,10 @@ I wanted to change the resources and population limits in a single-player game w
 
 You’ll need **64-bit Windows**, **.NET Framework 4.8** and a single-player `.aoe2spgame` save. The ZIP includes the unsigned executable, source code and recovery instructions. There’s no installer or configuration file.
 
+## AI disclosure
+
+I used OpenAI Codex to generate the code and help with testing and documentation. I decided how the editor should work, including overwriting the same slot, adding resources with each click and keeping the two population settings separate. The illustrations were also generated with AI.
+
 ## 🏰 Edit a save
 
 1. In the game, make a manual save and remember the slot name.
@@ -101,10 +105,6 @@ Expected SHA-256
 I edited a save with v3.1, loaded it in Age of Empires II DE and confirmed the changes in-game. The test covered one save. Results can vary with game updates and scenario rules.
 
 A separate test run on a synthetic save passed 99 overwrite checks and 22 interface checks. These covered repeated resource additions, independent population changes, backups and restoring the original file byte for byte.
-
-## AI disclosure
-
-I used OpenAI Codex to generate the code and help with testing and documentation. I decided how the editor should work, including overwriting the same slot, adding resources with each click and keeping the two population settings separate. The illustrations were also generated with AI.
 
 ## Contributing
 
